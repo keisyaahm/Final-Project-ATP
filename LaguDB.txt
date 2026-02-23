@@ -1,0 +1,50 @@
+SORAI|Nadin|Pop|360|0
+Lantas|Juicy Luicy|Lainnya|228|0
+Akad|Payung Teduh|Lainnya|260|0
+Lose Yourself|Eminem|Lainnya|326|0
+Gala Bunga Matahari|Sal Priadi|Lainnya|203|0
+Cello Suite No. 1|Johann S. Bach|Classical|150|0
+Nocturne Op. 9 No. 2|Chopin|Classical|272|0
+Turkish March|Mozart|Classical|211|0
+Fur Elise|L. van Beethoven|Classical|175|0
+Don't Know Why|Norah Jones|Jazz|186|0
+Feeling Good|Michael Buble|Jazz|237|0
+From The Start|Laufey|Jazz|169|0
+Bitterlove|Ardhito Pramono|Jazz|250|0
+Sweet Child O' Mine|Guns N' Roses|Rock|356|0
+Numb|Linkin Park|Rock|187|0
+Do I Wanna Know?|Arctic Monkeys|Rock|272|0
+Kangen|Dewa 19|Rock|309|0
+Levitating|Dua Lipa|Pop|203|0
+drivers license|Olivia Rodrigo|Pop|242|0
+Just the Way You Are|Bruno Mars|Pop|220|0
+Sial|Mahalini|Pop|243|0
+At Last|Etta James|Jazz|180|0
+My Funny Valentine|Chet Baker|Jazz|139|0
+L-O-V-E|Nat King Cole|Jazz|153|0
+The Girl from Ipanema|Stan Getz|Jazz|315|0
+What a Wonderful World|Louis Armstrong|Jazz|141|0
+Fly Me to the Moon|Frank Sinatra|Jazz|147|0
+Hot Sh*t|Cardi B|Lainnya|210|0
+WAP|Cardi B|Lainnya|187|0
+Bodak Yellow|Cardi B|Lainnya|223|0
+Money|Cardi B|Lainnya|183|0
+Up|Cardi B|Lainnya|156|0
+pov|Ariana Grande|Pop|201|0
+yes, and?|Ariana Grande|Pop|214|0
+7 rings|Ariana Grande|Pop|178|0
+we can’t be friends|Ariana Grande|Pop|228|0
+Into You|Ariana Grande|Pop|244|0
+Membasuh|Hindia|Lainnya|370|0
+Jam Makan Siang|Hindia|Lainnya|254|0
+Cincin|Hindia|Lainnya|266|0
+Evaluasi|Hindia|Lainnya|200|0
+Secukupnya|Hindia|Lainnya|208|0
+Alexandra|Reality Club|Lainnya|205|0
+Telenovela|Reality Club|Lainnya|225|0
+Anything You Want|Reality Club|Lainnya|217|0
+Elastic Hearts|Reality Club|Lainnya|250|0
+Is It The Answer?|Reality Club|Lainnya|225|0
+Rayuan Perempuan Gila|Nadin Amizah|Lainnya|320|0
+Paman Tua|Nadin Amizah|Lainnya|225|0
+Sorai|Nadin Amizah|Lainnya|278|1

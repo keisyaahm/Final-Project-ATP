@@ -1,0 +1,70 @@
+My Music Library
+
+#Deskripsi project 
+Nama Aplikasi: IT'S SPOTIFY KW
+Fungsi utama apk:
+1. Menyimpan daftar lagu (judul, penyanyi, genre, durasi, favorit)
+2. Mencari lagu (by judul, penyanyi, genre)
+3. Mengelola lagu favorit
+4. Mengelola playlist (buat playlist, lihat isi, tambah lagu ke playlist)
+5. Menambah/menghapus lagu dari database
+6. Menyimpan semua data ke file .txt agar tidak hilang saat program ditutup
+7. Memiliki database awal 50 lagu yang langsung muncul ketika program pertama kali dijalankan (LaguDB.txt dibuat dan diload ke linked list) 
+
+#Source Code
+1. Struct dan Linked List
+	-struct lagu: judul, penyanyi, genre, durasi, favorit, pointer next
+	-struct playlist: nama, pointer head_lagu, pointer next
+	-Fungsi: buatLaguBar, tambahLaguKeList, menambahkanLagu, menghapuslagu, tampilanLagu, tampilkanLaguFavorit, carilagu, hitungJumlahLagu
+2. Malloc
+   Menggunakan new:
+	lagu* baru = new lagu;
+	playlist* p = new playlist;
+3. File I/O (fstream dan text file)
+   File:
+	LaguDB.txt=seluruh database lagu
+	Favorit.txt=semua lagu favorit
+	Playlist.txt=daftar playlist dan isi lagunya
+   Fungsi:
+   -buatDatabaseDefault
+   -loadDatabaseLagu
+   -simpanDatabaseLagu
+   -simpanLaguFavorit
+   -simpanSemuaPlaylist
+4. Searching
+   Pencarian substring menggunakan string::find:
+    -cariLaguByPenyanyi
+    -cariLaguByGenre
+    -cariLaguByJudul
+    -carilagu (di playlist)
+5. Sorting
+   -Sorting lagu berdasarkan judul di playlist pakai bubble sort linked list
+   -Fungsi: swap(lagu*, lagu*), sort_lagu(playlist* &head) = di lihatIsiPlaylist
+6. Menu Flow
+   -Main, menuDiscover, menuYourLibrary, menuStudioMode, Enter
+   -Discover= tampilanLagu, cariLaguByPenyanyi, cariLaguByGenre, cariLaguByJudul
+   -Your Library= tampilkanLaguFavorit, tandaiLaguFavorit, fungsi playlist (lihat / buat / tambah lagu)
+   -Studio Mode= menambahlagu, menghapuslagu, editlagu
+
+#Input / Output
+ Input= Pilihan menu
+        Data lagu (judul, penyanyi, genre, durasi)
+        Judul lagu untuk hapus/edit
+        Nama playlist
+        Kata pencarian
+        Nomor lagu fav
+ Output: Daftar lagu and playlist
+         Informasi pencarian
+         Pemberitahuan (gagal/berhasil)
+         File .txt yang bisa di update
+
+#Constrain
+ -Lagu di database cuma 50 (Bisa ditambah user)
+ -Durasi= integer dalam detik/s
+ -Judul, genre, penyanyi itu string, tidak boleh ada |
+ -Favorit bool
+ -Genre= Pop, rock. jaxx, classical, lainnya.
+ -NO class/STL
+ -Hanya struct, pointer, linked list
+ -Semua data harus tersimpan di file
+ -Playlist harus tampil terurut (yang diatas yang terakhir di input)
